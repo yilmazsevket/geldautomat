@@ -1,0 +1,18 @@
+# Java / Build
+bin/
+out/
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log
